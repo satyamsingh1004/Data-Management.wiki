@@ -1,0 +1,8 @@
+Reference data
+Financial hierarchies
+Customer segmentation
+Currency information
+State or country codes
+Organizational unit types
+Language codes
+Cost centers
