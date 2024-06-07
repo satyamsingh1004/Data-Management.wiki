@@ -31,3 +31,20 @@
   * Content update cycle job schedules and dependencies
   * Recovery and backup rules
   * Data access rights, groups, roles
+
+* Operational Metadata describes details of the processing and accessing of data. For example:
+  * Logs of job execution for batch programs
+  * History of extracts and results
+  * Schedule anomalies
+  * Results of audit, balance, control measurements
+  * Error Logs
+  * Reports and query access patterns, frequency, and execution time
+  * Patches and Version maintenance plan and execution, current patching level
+  * Backup, retention, date created, disaster recovery provisions
+  * SLA requirements and provisions
+  * Volumetric and usage patterns
+  * Data archiving and retention rules, related archives
+  * Purge criteria
+  * Data sharing rules and agreements
+  * Technical roles and responsibilities, contacts
+
