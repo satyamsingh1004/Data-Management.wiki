@@ -1,0 +1,1 @@
+* Metadata is often categorized into three types: business, technical, and operational.
