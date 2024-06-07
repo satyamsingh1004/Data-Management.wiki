@@ -14,3 +14,20 @@
   * Security/privacy level of data
   * Known issues with data
   * Data usage notes
+
+* Examples of Technical Metadata include:
+  * Physical database table and column names
+  * Column properties
+  * Database object properties
+  * Access permissions
+  * Data CRUD (create, replace, update and delete) rules
+  * Physical data models, including data table names, keys, and indexes
+  * Documented relationships between the data models and the physical assets
+  * ETL job details
+  * File format schema definitions
+  * Source-to-target mapping documentation
+  * Data lineage documentation, including upstream and downstream change impact information
+  * Program and application names and descriptions
+  * Content update cycle job schedules and dependencies
+  * Recovery and backup rules
+  * Data access rights, groups, roles
