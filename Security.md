@@ -12,3 +12,6 @@
 
 
 ## 2. Obfuscation or Masking
+
+## Protecting Sensitive Data
+![image](https://github.com/satyamsingh1004/Data-Management/assets/18613788/52e7d1dd-9ee3-43af-a933-9b634d305b2c)
