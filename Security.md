@@ -1,4 +1,5 @@
 ## 1. Encryption
+  * Sometimes hashing is used as verification of transmission integrity or identity
   * There are four main methods of encryption – hash, symmetric, private-key, and public-key
 
 ### 1.1 Hashing
