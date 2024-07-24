@@ -1,6 +1,7 @@
 ## 1. Encryption
   * Sometimes hashing is used as verification of transmission integrity or identity
   * There are four main methods of encryption – hash, symmetric, private-key, and public-key
+  * Symmetric encryption involves using a single secret key to encrypt and decrypt data, while asymmetric encryption uses a pair of keys – a public key and a private key – to encrypt and decrypt data. 
 
 ### 1.1 Hashing
   * Common hashing algorithms are Message Digest 5 (MD5) and Secure Hashing Algorithm (SHA).
